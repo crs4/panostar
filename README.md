@@ -2,6 +2,18 @@
 
 # State-of-the-art in deep learning approaches for automatic single-panorama indoor modeling and exploration [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+> [!IMPORTANT]
+> **NEW — SIGGRAPH Asia 2026 Course & Lecture Slides**
+>
+> Building on our Eurographics 2026 STAR, we presented the course **Deep Learning and Generative AI for Structure-Aware Indoor Panorama Modeling and VR Exploration** at SIGGRAPH Asia 2026, Kuala Lumpur, Malaysia, on December 1, 2026.
+>
+> **Course authors:** Giovanni Pintore (CRS4), Marco Agus (HBKU), and Enrico Gobbetti (CRS4).  
+> **Lecturers:** Giovanni Pintore and Marco Agus.
+>
+> The course extends the survey with recent advances in foundation models, generative panorama modeling, 3D reconstruction, scene editing, and geometry-guided 360° video generation.
+>
+> 📄 **[Download course slides (PDF)](assets/siggraphasia2026-course-slides.pdf)** · [Official course page](https://sa2026.conference-schedule.org/presentation/?id=crs_102&sess=sess181) · [ACM publication](https://doi.org/10.1145/3829249.3837798)
+
 ### Authors
 
 * **Giovanni Pintore** *CRS4, Italy* [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--8944--1045-green)](https://orcid.org/0000-0001-8944-1045)
