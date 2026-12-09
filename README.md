@@ -8,7 +8,6 @@
 > Building on our Eurographics 2026 STAR, we presented the course **Deep Learning and Generative AI for Structure-Aware Indoor Panorama Modeling and VR Exploration** at SIGGRAPH Asia 2026, Kuala Lumpur, Malaysia, on December 1, 2026.
 >
 > **Course authors:** Giovanni Pintore (CRS4), Marco Agus (HBKU), and Enrico Gobbetti (CRS4).  
-> **Lecturers:** Giovanni Pintore and Marco Agus.
 >
 > The course extends the survey with recent advances in foundation models, generative panorama modeling, 3D reconstruction, scene editing, and geometry-guided 360° video generation.
 >
